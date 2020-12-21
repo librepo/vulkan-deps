@@ -70,6 +70,24 @@
       "parentUuid": "dea73691_b9e45275",
       "revId": "d728021abb970d45fff3cecd06117e270bbcc852",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "786d0bcd_9dbc998b",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1308774
+      },
+      "writtenOn": "2020-12-21T21:16:52Z",
+      "side": 1,
+      "message": "chromium-branch-creators does not have push to refs/heads/* in angle (at least not directly).\n\ndevtools/devtools-frontend has no grants at all for refs/tags/*\n\nThat aspect would seem to be something for a more general review after prod-freeze is lifted.\n\nThis change would appear to resolve the current issue, and is minimal in deference to the prod freeze.",
+      "parentUuid": "98c46a9a_f3301efa",
+      "revId": "d728021abb970d45fff3cecd06117e270bbcc852",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
