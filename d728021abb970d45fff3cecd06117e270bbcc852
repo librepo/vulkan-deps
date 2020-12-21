@@ -88,6 +88,24 @@
       "parentUuid": "98c46a9a_f3301efa",
       "revId": "d728021abb970d45fff3cecd06117e270bbcc852",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acf68837_38d8b78f",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1308774
+      },
+      "writtenOn": "2020-12-21T21:20:39Z",
+      "side": 1,
+      "message": "Resolving per discussion  in chat.",
+      "parentUuid": "786d0bcd_9dbc998b",
+      "revId": "d728021abb970d45fff3cecd06117e270bbcc852",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
