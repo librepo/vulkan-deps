@@ -52,6 +52,24 @@
       "parentUuid": "4bbb16d5_925de56d",
       "revId": "d728021abb970d45fff3cecd06117e270bbcc852",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98c46a9a_f3301efa",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1114919
+      },
+      "writtenOn": "2020-12-21T21:10:19Z",
+      "side": 1,
+      "message": "Ah, i see. Makes perfect sense. Let\u0027s grant all of it then.",
+      "parentUuid": "dea73691_b9e45275",
+      "revId": "d728021abb970d45fff3cecd06117e270bbcc852",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
