@@ -106,6 +106,24 @@
       "parentUuid": "786d0bcd_9dbc998b",
       "revId": "d728021abb970d45fff3cecd06117e270bbcc852",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0cf62b42_41d41b44",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1002222
+      },
+      "writtenOn": "2020-12-21T21:26:04Z",
+      "side": 1,
+      "message": "\u003e devtools/devtools-frontend has no grants at all for refs/tags/*\n\nThat\u0027s an irrelevant comparison because that\u0027s not a recursedeps repo. That\u0027s just \"a repo that we branch along with Chrome\"; it doesn\u0027t have a DEPS file that Chrome might need to manipulate, and thus doesn\u0027t need permissions to commit anything.",
+      "parentUuid": "acf68837_38d8b78f",
+      "revId": "d728021abb970d45fff3cecd06117e270bbcc852",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
