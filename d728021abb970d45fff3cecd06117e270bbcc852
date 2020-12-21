@@ -34,6 +34,24 @@
       "parentUuid": "9a921eb7_bbf87fa2",
       "revId": "d728021abb970d45fff3cecd06117e270bbcc852",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dea73691_b9e45275",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1002222
+      },
+      "writtenOn": "2020-12-21T21:09:05Z",
+      "side": 1,
+      "message": "I think it depends on the circumstances. If there are unpinned entries in the recursed DEPS, then the branching process needs to be able to commit a DEPS with those entries pinned. Even if there are no unpinned entries at the moment, it\u0027s probably safest to grant push permission, otherwise things will break if someone unknowingly adds an unpinned ref.",
+      "parentUuid": "4bbb16d5_925de56d",
+      "revId": "d728021abb970d45fff3cecd06117e270bbcc852",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
