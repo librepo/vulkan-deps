@@ -74,6 +74,30 @@
       },
       "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fdfa9284_f62c3984",
+        "filename": "update-commit-message.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1329751
+      },
+      "writtenOn": "2021-01-12T20:21:14Z",
+      "side": 1,
+      "message": "True. I could use the DEPS file as a guide if I have access to gclient. Also not sure exactly how to get the DEPS for the old rev in the script since it\u0027s a hook that\u0027s happening after the update. What do you suggest? Should I use the same tools as ANGLE\u0027s other roll_deps script?",
+      "parentUuid": "015f4490_6bcb5236",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 43
+      },
+      "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
