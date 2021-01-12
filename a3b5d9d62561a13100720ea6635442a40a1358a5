@@ -16,6 +16,23 @@
       "message": "Dan/Eric, can you quickly eyeball this and see if you notice any issues with this script for the auto-rollers?",
       "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0baf4b5_3bfb276a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002142
+      },
+      "writtenOn": "2021-01-12T17:51:16Z",
+      "side": 1,
+      "message": "Similar vein, but in tint we\u0027ve been using https://dawn.googlesource.com/tint/+/refs/heads/main/tools/roll-all if you wanted to copy instead of creating new one. It leaves you with an editor window so you can update the commit message at the end if desired. Was written by Ryan Harrison",
+      "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
