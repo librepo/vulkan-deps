@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d94e0c4f_0fea46e9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1329751
+      },
+      "writtenOn": "2021-01-12T17:42:22Z",
+      "side": 1,
+      "message": "Dan/Eric, can you quickly eyeball this and see if you notice any issues with this script for the auto-rollers?",
+      "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
