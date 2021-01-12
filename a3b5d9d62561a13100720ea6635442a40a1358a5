@@ -51,6 +51,29 @@
       "parentUuid": "d0baf4b5_3bfb276a",
       "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "015f4490_6bcb5236",
+        "filename": "update-commit-message.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1118354
+      },
+      "writtenOn": "2021-01-12T20:15:14Z",
+      "side": 1,
+      "message": "I\u0027m slightly concerned about this; if someone manually updates the DEPS file and doesn\u0027t follow the expected format, we could end up with something like this:\n\nabc123 Roll some-dep from A to B\ndef456 Manually update some-dep to C\nace789 Roll some-dep from C to D\n\nThis assertion will fail, and the roller will become permanently stuck, requiring manual intervention. It seems safer to just assume that the first \"begin\" revision and the last \"end\" revision we encounter are the ones to use.\n\nThe most reliable way would be to actually read the DEPS files at the old and new revisions.",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 43
+      },
+      "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
