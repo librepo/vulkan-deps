@@ -98,6 +98,30 @@
       },
       "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4f525b6_6babc9fe",
+        "filename": "update-commit-message.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1118354
+      },
+      "writtenOn": "2021-01-12T20:32:13Z",
+      "side": 1,
+      "message": "I believe that gclient should be present on this roller.  You can do \"git show ${old_rev}:DEPS\" to get the old version of the file, but that doesn\u0027t help you for parsing, AFAIK gclient has no support for parsing text.  *Maybe* you could get away with something like:\n\ngit checkout ${old_rev}\nfrom \u003d {}\nfor dep in changed_deps:\n  from[dep] \u003d $(gclient getdep ${dep})\n\ngit checkout ${new_rev}\nto \u003d {}\nfor dep in changed_deps:\n  to[dep] \u003d $(gclient getdep ${dep})\n\nWe\u0027d have to be really careful to keep the checkout state consistent though.  I\u0027m not familiar with ANGLE\u0027s roll_deps script, so I can\u0027t say whether that would help.",
+      "parentUuid": "fdfa9284_f62c3984",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 43
+      },
+      "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
