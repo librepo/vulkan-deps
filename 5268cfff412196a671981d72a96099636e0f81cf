@@ -39,6 +39,30 @@
       },
       "revId": "5268cfff412196a671981d72a96099636e0f81cf",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e2aad10_31c0e307",
+        "filename": "update-commit-message.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1329751
+      },
+      "writtenOn": "2021-02-04T15:09:49Z",
+      "side": 1,
+      "message": "I didn\u0027t see the value of doing this inside a temporary directory. I\u0027d have to create the temporary gclient.old, create the temporary DEPS, cwd into the temporary directory, then cwd back to the original directory. It all seemed much simpler just to create the temporary .old file. Note that \u0027revinfo\u0027 cannot take a path, it must be in the cwd, and that it cannot take a DEPS file arg (has to be inside the gclient file specified).\n\nWDYT, can we go with this approach? I can fix the indentation.",
+      "parentUuid": "0ef59287_7d54bfd0",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 105,
+        "endChar": 28
+      },
+      "revId": "5268cfff412196a671981d72a96099636e0f81cf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
