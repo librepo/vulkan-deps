@@ -16,6 +16,29 @@
       "message": "Eric/Dan, PTAL. This new script uses a significantly different method to get a more robust result.",
       "revId": "5268cfff412196a671981d72a96099636e0f81cf",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ef59287_7d54bfd0",
+        "filename": "update-commit-message.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1118354
+      },
+      "writtenOn": "2021-02-04T13:38:43Z",
+      "side": 1,
+      "message": "This could all be done in a temporary directory without needing to check in gclient.old.config or mess with .gitignore.\n\nAlso, everything below this comment does not need to be in the indented block.",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 105,
+        "endChar": 28
+      },
+      "revId": "5268cfff412196a671981d72a96099636e0f81cf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
