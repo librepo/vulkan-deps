@@ -122,6 +122,30 @@
       },
       "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "764b4dce_61882eff",
+        "filename": "update-commit-message.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1329751
+      },
+      "writtenOn": "2021-02-09T17:46:33Z",
+      "side": 1,
+      "message": "Ack, I ended up using gclient revinfo with the temp dir.",
+      "parentUuid": "a4f525b6_6babc9fe",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 43
+      },
+      "revId": "a3b5d9d62561a13100720ea6635442a40a1358a5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
