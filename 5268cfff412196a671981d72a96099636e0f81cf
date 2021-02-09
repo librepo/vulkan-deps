@@ -63,6 +63,30 @@
       },
       "revId": "5268cfff412196a671981d72a96099636e0f81cf",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c728a260_6815609e",
+        "filename": "update-commit-message.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1329751
+      },
+      "writtenOn": "2021-02-09T17:45:38Z",
+      "side": 1,
+      "message": "OK I went back and make it use the temp dir. Also switched to Python 3. Works fine on Windows, not yet tested on Linux.",
+      "parentUuid": "4e2aad10_31c0e307",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 105,
+        "endChar": 28
+      },
+      "revId": "5268cfff412196a671981d72a96099636e0f81cf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
