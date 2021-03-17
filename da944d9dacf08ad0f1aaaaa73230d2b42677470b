@@ -50,6 +50,23 @@
       "message": "Ah, looks like the auto-roller caught up. Wouldn\u0027t let me submit this b/c it says it\u0027s empty.",
       "revId": "da944d9dacf08ad0f1aaaaa73230d2b42677470b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "def057cd_38c327ac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1119849
+      },
+      "writtenOn": "2021-03-17T16:00:59Z",
+      "side": 1,
+      "message": "Ah interesting, I didn\u0027t realize that spirv_headers was taken from spirv_tools. Tim rolled it there: https://chromium.googlesource.com/external/github.com/KhronosGroup/SPIRV-Tools.git/+/4f498774db5250c05fbdd8f24912ab2938401c00%5E%21/#F0",
+      "revId": "da944d9dacf08ad0f1aaaaa73230d2b42677470b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
