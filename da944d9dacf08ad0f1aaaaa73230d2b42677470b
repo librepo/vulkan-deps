@@ -33,6 +33,23 @@
       "message": "LGTM. Sure Corentin if you want to take on ownership that would be welcome. Feel free to update the relevant files.",
       "revId": "da944d9dacf08ad0f1aaaaa73230d2b42677470b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7919a428_26862ac5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1329751
+      },
+      "writtenOn": "2021-03-17T14:35:59Z",
+      "side": 1,
+      "message": "Ah, looks like the auto-roller caught up. Wouldn\u0027t let me submit this b/c it says it\u0027s empty.",
+      "revId": "da944d9dacf08ad0f1aaaaa73230d2b42677470b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
