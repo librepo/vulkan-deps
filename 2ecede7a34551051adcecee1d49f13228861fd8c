@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02de54ff_9912ddba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1329751
+      },
+      "writtenOn": "2021-07-15T11:04:32Z",
+      "side": 1,
+      "message": "SPIRV-Tools gets rolled in automatically, you shouldn\u0027t need to manually roll Peter.",
+      "revId": "2ecede7a34551051adcecee1d49f13228861fd8c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
