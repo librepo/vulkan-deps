@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f4971d9_15eb4608",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1237795
+      },
+      "writtenOn": "2023-03-06T22:47:12Z",
+      "side": 1,
+      "message": "A step in our migration to git submodules.\nhttps://groups.google.com/a/chromium.org/g/chromium-dev/c/weYzs3_WWts\n\n.gitmodules content should match what\u0027s listed in DEPS dependencies",
+      "revId": "ae919ed437e7ea921d9a63439832bffc5cc578c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
