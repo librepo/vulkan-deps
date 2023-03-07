@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "162bef4e_3a74e3f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1237795
+      },
+      "writtenOn": "2023-03-07T23:20:49Z",
+      "side": 1,
+      "message": "I don\u0027t have permissions to Submit, could you merge it instead?",
+      "revId": "7239374d8f8f527a70c5dff9704d2e6a80f38983",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
