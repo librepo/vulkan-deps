@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81e0ba8e_8aec48be",
+        "filename": "glslang/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1119849
+      },
+      "writtenOn": "2023-07-05T12:16:23Z",
+      "side": 1,
+      "message": "I don\u0027t think we ship these.",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "620c6939_38338347",
+        "filename": "spirv-cross/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1119849
+      },
+      "writtenOn": "2023-07-05T12:16:23Z",
+      "side": 1,
+      "message": "I don\u0027t think we ship these.",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd691815_6dee25e5",
+        "filename": "vulkan-loader/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1119849
+      },
+      "writtenOn": "2023-07-05T12:16:23Z",
+      "side": 1,
+      "message": "I\u0027m not sure we ship these, Shahbaz do you know if ANGLE uses it?",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f2125ba_fbfbf963",
+        "filename": "vulkan-tools/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1119849
+      },
+      "writtenOn": "2023-07-05T12:16:23Z",
+      "side": 1,
+      "message": "I don\u0027t think we ship these.",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08fb5c44_abfce914",
+        "filename": "vulkan-validation-layers/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1119849
+      },
+      "writtenOn": "2023-07-05T12:16:23Z",
+      "side": 1,
+      "message": "I don\u0027t think we ship these.",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
