@@ -53,6 +53,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d6efaff_486eeebd",
+        "filename": "glslang/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1544922
+      },
+      "writtenOn": "2023-07-07T07:57:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "412e18f2_022eb77d",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "620c6939_38338347",
@@ -102,6 +120,24 @@
       "side": 1,
       "message": "Skia doesn\u0027t use this (at least, not in any configuration that\u0027s shipped by chromium).",
       "parentUuid": "620c6939_38338347",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00f76279_68c2e3f7",
+        "filename": "spirv-cross/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1544922
+      },
+      "writtenOn": "2023-07-07T07:57:11Z",
+      "side": 1,
+      "message": "@renewitt, what do you think?",
+      "parentUuid": "9501b81d_bd5c1bb5",
       "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -176,6 +212,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "86b81abd_41d5aa8a",
+        "filename": "vulkan-tools/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1544922
+      },
+      "writtenOn": "2023-07-07T07:57:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "62e1b920_22b191ae",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "08fb5c44_abfce914",
@@ -189,6 +243,24 @@
       "writtenOn": "2023-07-05T12:16:23Z",
       "side": 1,
       "message": "I don\u0027t think we ship these.",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d6e68eb_d779bce9",
+        "filename": "vulkan-validation-layers/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1544922
+      },
+      "writtenOn": "2023-07-07T07:57:11Z",
+      "side": 1,
+      "message": "Setting this to `no`, based on this comment and the description below saying it\u0027s for development.",
+      "parentUuid": "08fb5c44_abfce914",
       "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
