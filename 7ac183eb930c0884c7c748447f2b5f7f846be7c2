@@ -144,6 +144,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3ba85e7d_79bb6966",
+        "filename": "spirv-cross/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1553262
+      },
+      "writtenOn": "2023-07-11T22:10:14Z",
+      "side": 1,
+      "message": "We\u0027ve run into this a bit with deps that have a cross over with Chrome and their stand alone builds. \n\nSince it\u0027s not shipped with Chromium, and we\u0027re primarily adding this in effort to do some SBOM validation and clean up credits, I think we could leave it as not shipped. Eventually we\u0027ll use binary analysis for both of these ideally and not rely on this static field.\n\nA comment might be helpful here though saying the above? Would that work for you?",
+      "parentUuid": "00f76279_68c2e3f7",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cd691815_6dee25e5",
         "filename": "vulkan-loader/README.chromium",
         "patchSetId": 1
