@@ -160,6 +160,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "28a863eb_e05dd6aa",
+        "filename": "spirv-cross/README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1544922
+      },
+      "writtenOn": "2023-07-12T03:39:45Z",
+      "side": 1,
+      "message": "I have updated this to `Shipped: no`. Further down, the `Description` says `This project is not secure (yet!) and should only be used for\nprototyping, and not shipped to users.`, which I feel is sufficient context.\n\nI haven\u0027t expanded on the description here to specify that Skia may ship it in their standalone build.",
+      "parentUuid": "3ba85e7d_79bb6966",
+      "revId": "7ac183eb930c0884c7c748447f2b5f7f846be7c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cd691815_6dee25e5",
