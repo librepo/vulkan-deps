@@ -16,6 +16,24 @@
       "message": "Friendly ping - would be good to have your confirmation.",
       "revId": "fad81b59fe1c319f1e4733edbdefb90225693256",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fec27fc_cef7d20a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1300114
+      },
+      "writtenOn": "2023-07-17T15:49:02Z",
+      "side": 1,
+      "message": "LGTM, I don\u0027t have vote permission though.",
+      "parentUuid": "0f280c25_47cb1904",
+      "revId": "fad81b59fe1c319f1e4733edbdefb90225693256",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
