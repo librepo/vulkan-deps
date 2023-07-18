@@ -34,6 +34,23 @@
       "parentUuid": "0f280c25_47cb1904",
       "revId": "fad81b59fe1c319f1e4733edbdefb90225693256",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed77d973_16a7ff8d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1544922
+      },
+      "writtenOn": "2023-07-18T01:19:42Z",
+      "side": 1,
+      "message": "I don\u0027t have submit permissions for this repo - is someone else able to trigger it please?",
+      "revId": "fad81b59fe1c319f1e4733edbdefb90225693256",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
