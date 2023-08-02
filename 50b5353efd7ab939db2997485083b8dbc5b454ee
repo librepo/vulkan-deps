@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44842edc_04e7351e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1520902
+      },
+      "writtenOn": "2023-08-02T17:19:33Z",
+      "side": 1,
+      "message": "This change might break the vulkan-deps --\u003e ANGLE AutoRoller. The AutoRoller failed to create CL that is supposed to merge latests change in vulkan-deps to ANGLE. Here is the error message: https://paste.googleplex.com/4624068488724480, at line 43, it says `Error: 31\u003e Wrong keys \u0027git_dependencies\u0027`. \n\n@Josip, would you please help take a look and see if you can provide a fix to unblock the vulkan-deps --\u003e ANGLE AutoRoller? Thank you.",
+      "revId": "50b5353efd7ab939db2997485083b8dbc5b454ee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
