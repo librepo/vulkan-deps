@@ -70,6 +70,24 @@
       "parentUuid": "86871e1c_e626ba02",
       "revId": "50b5353efd7ab939db2997485083b8dbc5b454ee",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c38414d3_e9fb564a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1520902
+      },
+      "writtenOn": "2023-08-02T19:22:06Z",
+      "side": 1,
+      "message": "Thank you Yuly!\n\n\u003e could you see if you update DEPS locally to latest vulkan-deps, gclient sync works?\n\nYes. It worked. I made below change in `angle/DEPS`:\n```\n--- a/DEPS\n+++ b/DEPS\n@@ -633,7 +633,7 @@ deps \u003d {\n   },\n \n   \u0027third_party/vulkan-deps\u0027: {\n-    \u0027url\u0027: \u0027{chromium_git}/vulkan-deps@ed9dadbd89cd7ca4a19be1e2fe3bc5be79b686d0\u0027,\n+    \u0027url\u0027: \u0027{chromium_git}/vulkan-deps@6c0c73a9f8c2b2ba284c714328c2abbfa16e9506\u0027,\n     \u0027condition\u0027: \u0027not build_with_chromium\u0027,\n   },\n```\nAnd then I ran `gclient sync -D`, it updates the third_party vulkan dependencies successfully. I can build ANGLE successfully, too.\n\n\u003e If it does, please open a bug like https://g-issues.skia.org/issues/40044404 for Skia Autoroll to update depot_tools.\n\nI opened a bug at https://g-issues.skia.org/issues/294254630.",
+      "parentUuid": "b0b6252d_02b73ee0",
+      "revId": "50b5353efd7ab939db2997485083b8dbc5b454ee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
