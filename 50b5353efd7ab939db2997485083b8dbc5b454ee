@@ -34,6 +34,24 @@
       "parentUuid": "44842edc_04e7351e",
       "revId": "50b5353efd7ab939db2997485083b8dbc5b454ee",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86871e1c_e626ba02",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1520902
+      },
+      "writtenOn": "2023-08-02T18:35:51Z",
+      "side": 1,
+      "message": "\u003e Is it possible to upgrade depot_tools?\n\nI do not know how to upgrade depot_tools. Adding @ynovikov@chromium.org for visibility.\n\n\u003e Alternatively, I can remove git_dependencies \u003d \u0027SYNC\u0027 from DEPS file as a follow up change.\n\nCan we proceed this way? And we can add it back after we upgrade the depot_tools.",
+      "parentUuid": "fc0411fa_565aded4",
+      "revId": "50b5353efd7ab939db2997485083b8dbc5b454ee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
