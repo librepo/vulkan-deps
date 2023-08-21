@@ -30,6 +30,9 @@ vars = {
   # Current revision of Khronos Vulkan-Tools.
   'vulkan_tools_revision': 'a7da7027ca9fd0901639f02619c226da9c6036f1',
 
+  # Current revision of Khronos Vulkan-Utility-Libraries.
+  'vulkan_utility_libraries_revision': 'd05c872b515498f8b6d035dc97be55bd3be25c9c',
+
   # Current revision of Khronos Vulkan-ValidationLayers.
   'vulkan_validation_revision': 'f990d5755372470865962d94b2236a701179787d',
 }
@@ -61,6 +64,10 @@ deps = {
 
   'vulkan-tools/src': {
     'url': '{chromium_git}/external/github.com/KhronosGroup/Vulkan-Tools@{vulkan_tools_revision}',
+  },
+
+  'vulkan-utility-libraries/src': {
+    'url': '{chromium_git}/external/github.com/KhronosGroup/Vulkan-Utility-Libraries@{vulkan_validation_revision}',
   },
 
   'vulkan-validation-layers/src': {
