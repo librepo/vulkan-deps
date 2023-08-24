@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f32603a9_a2515a71",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1256237
+      },
+      "writtenOn": "2023-08-24T21:00:29Z",
+      "side": 1,
+      "message": "Can you tag:\n\nBug: angleproject:8318",
+      "revId": "213db3de087fb30815983578eb0862fc4741462a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
