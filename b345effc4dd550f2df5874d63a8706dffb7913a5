@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af4e95eb_0bdaaafc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001921
+      },
+      "writtenOn": "2023-08-25T17:23:43Z",
+      "side": 1,
+      "message": "Please also add the new DEP as a git submodule.\nI think `gclient gitmodules` should do the trick per https://chromium.googlesource.com/chromium/src/+/main/docs/dependencies.md",
+      "revId": "b345effc4dd550f2df5874d63a8706dffb7913a5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
