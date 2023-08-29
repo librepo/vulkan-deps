@@ -16,6 +16,23 @@
       "message": "Thanks!",
       "revId": "988b88e1f4af397ac8917e29d98b94f2fd321faa",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80d89ea3_09139b82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1489778
+      },
+      "writtenOn": "2023-08-29T17:10:37Z",
+      "side": 1,
+      "message": "This looks like a simple dep to add. And because no current OWNERS are available I\u0027ll use pixel wranglers owners override here.",
+      "revId": "988b88e1f4af397ac8917e29d98b94f2fd321faa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
