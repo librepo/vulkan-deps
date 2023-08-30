@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad60324b_ab06ef4a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001921
+      },
+      "writtenOn": "2023-08-30T18:15:32Z",
+      "side": 1,
+      "message": "Corentin, could you PTAL?\nI think you\u0027re the only OWNER who\u0027s able to vote here.",
+      "revId": "ba6a573568afb7cc42e6b9f183ec1b850b4bd42f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
