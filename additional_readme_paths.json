@@ -6,5 +6,6 @@
     "vulkan-headers",
     "vulkan-loader",
     "vulkan-tools",
-    "vulkan-validation-layers"
+    "vulkan-validation-layers",
+    "lunarg-vulkantools"
 ]
