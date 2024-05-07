@@ -7,3 +7,4 @@ DEPS.old
 /vulkan-loader/src
 /vulkan-tools/src
 /vulkan-validation-layers/src
+/lunarg-vulkantools

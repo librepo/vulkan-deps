@@ -25,3 +25,6 @@
 [submodule "vulkan-validation-layers/src"]
 	path = vulkan-validation-layers/src
 	url = https://chromium.googlesource.com/external/github.com/KhronosGroup/Vulkan-ValidationLayers
+[submodule "lunarg-vulkantools/src"]
+	path = lunarg-vulkantools/src
+	url = https://chromium.googlesource.com/external/github.com/LunarG/VulkanTools/
