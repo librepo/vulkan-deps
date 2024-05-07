@@ -35,6 +35,9 @@ vars = {
 
   # Current revision of Khronos Vulkan-ValidationLayers.
   'vulkan_validation_revision': '397d8fbc0ed892e470d24208c199a014b7d5fabe',
+
+  # Current revision of Lunarg VulkanTools
+  'lunarg_vulkantools_revision': '5f1007deeb8d8ec089614d296f9b1b4bf9655d6b',
 }
 
 deps = {
@@ -72,5 +75,9 @@ deps = {
 
   'vulkan-validation-layers/src': {
     'url': '{chromium_git}/external/github.com/KhronosGroup/Vulkan-ValidationLayers@{vulkan_validation_revision}',
+  },
+
+  'lunarg-vulkantools/src': {
+    'url': '{chromium_git}/external/github.com/LunarG/VulkanTools@{lunarg_vulkantools_revision}',
   },
 }
