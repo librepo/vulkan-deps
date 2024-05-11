@@ -3,6 +3,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "3d4b1d5e_90ea2f23",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 3431749
+      },
+      "writtenOn": "2024-05-11T07:44:17Z",
+      "side": 1,
+      "message": "HEAD:refs/for/upstream/repo-1\n\nhttps://chromium-review.googlesource.com/c/vulkan-deps/+/5532893/comment/1df07040_37d2fb30/",
+      "revId": "74fc78d1c1630557a5340595ff90a179735759f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "1df07040_37d2fb30",
         "filename": "/COMMIT_MSG",
         "patchSetId": 2
@@ -14,6 +31,24 @@
       "writtenOn": "2024-05-11T07:35:35Z",
       "side": 1,
       "message": "HEAD:refs/for/upstream/repo-1",
+      "revId": "74fc78d1c1630557a5340595ff90a179735759f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46212eeb_923d0a88",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 3431749
+      },
+      "writtenOn": "2024-05-11T07:44:17Z",
+      "side": 1,
+      "message": "\u003e HEAD:refs/for/upstream/repo-1",
+      "parentUuid": "1df07040_37d2fb30",
       "revId": "74fc78d1c1630557a5340595ff90a179735759f4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
