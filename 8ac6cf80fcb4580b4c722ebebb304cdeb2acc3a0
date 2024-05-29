@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "8060e918_fa60019c",
+        "filename": ".gitignore",
+        "patchSetId": 6
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1256237
+      },
+      "writtenOn": "2024-05-29T17:06:56Z",
+      "side": 1,
+      "message": "For each of these files, can you add them alphabetically, following glslang?",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 19
+      },
+      "revId": "8ac6cf80fcb4580b4c722ebebb304cdeb2acc3a0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "83f2635d_b4a6a5b0",
@@ -14,6 +37,23 @@
       "writtenOn": "2024-05-29T12:23:33Z",
       "side": 1,
       "message": "I think this might be ready to go for the next roll?",
+      "revId": "8ac6cf80fcb4580b4c722ebebb304cdeb2acc3a0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e91e2dd_65c6ce30",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1256237
+      },
+      "writtenOn": "2024-05-29T17:06:56Z",
+      "side": 1,
+      "message": "Hey Mark, thanks for rebasing.  A little feedback on ordering, see if that helps the merge conflict.  If not, I think we\u0027ll have to squeeze it in between rolls.  Or I can pause the rollers",
       "revId": "8ac6cf80fcb4580b4c722ebebb304cdeb2acc3a0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
