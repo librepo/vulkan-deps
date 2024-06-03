@@ -50,6 +50,40 @@
       "message": "Do you expect to use it in Chromium or Dawn?\nMight be simpler just to have this as ANGLE\u0027s dependency and not vulkan-deps.",
       "revId": "d87953db3df8dd112d4c51e9c07d088e3cbd9087",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05e66eb7_6b74e3c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001921
+      },
+      "writtenOn": "2024-06-03T17:16:18Z",
+      "side": 1,
+      "message": "Nevermin",
+      "revId": "d87953db3df8dd112d4c51e9c07d088e3cbd9087",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f1795cc_7af9cf84",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001921
+      },
+      "writtenOn": "2024-06-03T17:16:18Z",
+      "side": 1,
+      "message": "Nevermind, this needs to be in vulkan-deps, so it can be updated together with Vulkan-Headers.\nShabi, we need another +1.\nAlso, if you see \"Submit\" button, click it, since this repo doesn\u0027t have a CQ.",
+      "revId": "d87953db3df8dd112d4c51e9c07d088e3cbd9087",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
