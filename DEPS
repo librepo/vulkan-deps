@@ -12,6 +12,9 @@ vars = {
   # Current revision of glslang, the Khronos SPIRV compiler.
   'glslang_revision': 'e8dd0b6903b34f1879520b444634c75ea2deedf5',
 
+  # Current revision of Lunarg VulkanTools
+  'lunarg_vulkantools_revision': '8d0541db068b94fee233540b87e1f94066a5b594',
+
   # Current revision of spirv-cross, the Khronos SPIRV cross compiler.
   'spirv_cross_revision': 'b8fcf307f1f347089e3c46eb4451d27f32ebc8d3',
 
@@ -72,5 +75,9 @@ deps = {
 
   'vulkan-validation-layers/src': {
     'url': '{chromium_git}/external/github.com/KhronosGroup/Vulkan-ValidationLayers@{vulkan_validation_revision}',
+  },
+
+  'lunarg-vulkantools/src': {
+    'url': '{chromium_git}/external/github.com/LunarG/VulkanTools@{lunarg_vulkantools_revision}',
   },
 }
