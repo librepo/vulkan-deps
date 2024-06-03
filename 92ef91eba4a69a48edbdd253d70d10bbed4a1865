@@ -24,6 +24,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f31cc213_56c0d37b",
+        "filename": ".gitmodules",
+        "patchSetId": 7
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1511618
+      },
+      "writtenOn": "2024-06-03T16:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0b647f2b_0f99a425",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 0
+      },
+      "revId": "92ef91eba4a69a48edbdd253d70d10bbed4a1865",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8c875c03_0329b995",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-06-03T15:57:44Z",
       "side": 1,
       "message": "Can you move this up too?",
+      "range": {
+        "startLine": 80,
+        "startChar": 0,
+        "endLine": 80,
+        "endChar": 29
+      },
+      "revId": "92ef91eba4a69a48edbdd253d70d10bbed4a1865",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "11994fd7_d0de46fb",
+        "filename": "DEPS",
+        "patchSetId": 7
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1511618
+      },
+      "writtenOn": "2024-06-03T16:23:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c875c03_0329b995",
       "range": {
         "startLine": 80,
         "startChar": 0,
