@@ -33,6 +33,23 @@
       "message": "Note that in order to get this into ANGLE, ANGLE\u0027s DEPS would need to be modified as well, like in https://chromium-review.googlesource.com/c/angle/angle/+/5545577.\nAnd https://autoroll.skia.org/r/vulkan-deps-angle-autoroll would need to be configured to update the new dependency like in crbug.com/341002187#comment9.",
       "revId": "d87953db3df8dd112d4c51e9c07d088e3cbd9087",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "788ea293_55267ed4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001921
+      },
+      "writtenOn": "2024-06-03T17:09:15Z",
+      "side": 1,
+      "message": "Do you expect to use it in Chromium or Dawn?\nMight be simpler just to have this as ANGLE\u0027s dependency and not vulkan-deps.",
+      "revId": "d87953db3df8dd112d4c51e9c07d088e3cbd9087",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
