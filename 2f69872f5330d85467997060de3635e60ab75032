@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "624a6fe6_30f19bb1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1256237
+      },
+      "writtenOn": "2024-06-14T20:02:22Z",
+      "side": 1,
+      "message": "Okay, looks good to me, but I can\u0027t approve it.",
+      "revId": "2f69872f5330d85467997060de3635e60ab75032",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
