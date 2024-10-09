@@ -16,6 +16,23 @@
       "message": "ptal. i need two +1 and someone to help me trigger submission",
       "revId": "6ba569a7f72dfd39d4584b565ae1077f86c927ea",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd22f6db_2b257a1b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1119849
+      },
+      "writtenOn": "2024-10-09T09:47:28Z",
+      "side": 1,
+      "message": "LGTM!",
+      "revId": "6ba569a7f72dfd39d4584b565ae1077f86c927ea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
