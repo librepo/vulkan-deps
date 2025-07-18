@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "efcec48f_c7611e13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001921
+      },
+      "writtenOn": "2025-07-18T14:40:48Z",
+      "side": 1,
+      "message": "We\u0027ve stopped using vulkan-deps repo + recursedeps.\nNow the individual components are flattened into places like:\nhttps://source.chromium.org/chromium/chromium/src/+/main:third_party/vulkan-loader/README.chromium\nhttps://source.chromium.org/chromium/chromium/src/+/main:third_party/angle/third_party/vulkan-loader/README.chromium\nhttps://source.chromium.org/chromium/chromium/src/+/main:third_party/dawn/third_party/vulkan-loader/README.chromium",
+      "revId": "7b8aff416440e0588d8f977ff15f2108b6117047",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
